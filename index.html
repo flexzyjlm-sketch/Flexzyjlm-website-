@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The official website of Flexzy JLM — music, biography, videos and bookings.">
+  <meta name="theme-color" content="#080808">
+  <title>Flexzy JLM | Official Artist Website</title>
+  <style>
+    :root{--gold:#d6ad55;--gold2:#f2d58b;--black:#080808;--panel:#121212;--muted:#b8b1a3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:#f7f4ed;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#080808ed;border-bottom:1px solid #302718;backdrop-filter:blur(12px)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:3px;color:var(--gold);font-size:1.2rem}
+    nav ul{display:flex;gap:22px;list-style:none;padding:0;margin:0;flex-wrap:wrap}nav a:hover{color:var(--gold2)}
+    .hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:90px 0;background:radial-gradient(ellipse at 50% 20%,#46351b 0,#17120b 34%,#080808 72%)}
+    .eyebrow{color:var(--gold2);letter-spacing:5px;text-transform:uppercase;font-size:.78rem;font-weight:bold}
+    h1{font-size:clamp(3.5rem,11vw,8rem);line-height:.95;margin:20px 0;color:var(--gold);letter-spacing:-4px}
+    .hero p{max-width:650px;margin:0 auto 30px;color:#ddd2bd;font-size:1.15rem}
+    .btn{display:inline-block;padding:13px 24px;border:1px solid var(--gold);color:var(--gold);font-weight:bold;letter-spacing:1px;margin:6px;transition:.2s}
+    .btn.primary{background:var(--gold);color:#090909}.btn:hover{transform:translateY(-2px);background:var(--gold2);color:#080808}
+    section{padding:82px 0;border-bottom:1px solid #211b11}.section-label{color:var(--gold);text-transform:uppercase;letter-spacing:4px;font-size:.75rem;font-weight:bold}
+    h2{font-size:clamp(2rem,5vw,3.4rem);margin:8px 0 24px}.lead{color:var(--muted);max-width:760px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.tile{background:linear-gradient(145deg,#1a1711,#101010);border:1px solid #3b2e19;padding:24px;min-height:170px}
+    .tile h3{color:var(--gold2);margin-top:0}.tile p{color:var(--muted)}
+    .quote{border-left:3px solid var(--gold);padding:10px 0 10px 22px;color:#e8d7b5;font-size:1.2rem;max-width:760px}
+    .contact{background:#100d08}.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.socials a{border:1px solid #6e552b;padding:10px 16px;color:var(--gold2)}
+    footer{padding:28px 0;color:#9d9485;font-size:.85rem;text-align:center}
+    @media(max-width:720px){nav{align-items:flex-start;padding:18px 0;flex-direction:column}nav ul{gap:12px;font-size:.9rem}.grid{grid-template-columns:1fr}h1{letter-spacing:-2px}.hero{min-height:68vh}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">FLEXZY JLM</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#music">Music</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap">
+    <div class="eyebrow">The official artist website</div>
+    <h1>FLEXZY<br>JLM</h1>
+    <p>Driven by ambition. Rooted in Obot Akara. Making music with a vision that reaches the world.</p>
+    <a class="btn primary" href="#music">EXPLORE MY MUSIC</a>
+    <a class="btn" href="#about">MY STORY</a>
+  </div></section>
+  <section id="about"><div class="wrap">
+    <div class="section-label">Get to know the artist</div><h2>About Flexzy JLM</h2>
+    <p class="lead">Flexzy JLM is a music artist from Obot Akara, Akwa Ibom State, Nigeria. With a strong sense of identity, determination and a global vision, he is working towards building a lasting name in music and connecting with listeners everywhere.</p>
+    <p class="quote">“Yesterday I dared to struggle. Today I dare to win.”</p>
+  </div></section>
+  <section id="music"><div class="wrap">
+    <div class="section-label">The sound and the story</div><h2>Music</h2>
+    <p class="lead">Discover the music of Flexzy JLM. Add your official streaming links and latest releases here so fans can listen directly.</p>
+    <div class="grid">
+      <article class="tile"><h3>Latest Releases</h3><p>New music and official releases will be featured here.</p></article>
+      <article class="tile"><h3>Featured Tracks</h3><p>Choose the songs you want fans to discover first.</p></article>
+      <article class="tile"><h3>Streaming</h3><p>Add your Spotify, Apple Music, Audiomack or YouTube links.</p></article>
+    </div>
+  </div></section>
+  <section id="gallery"><div class="wrap">
+    <div class="section-label">Visual identity</div><h2>Gallery & Videos</h2>
+    <p class="lead">Artist portraits, music artwork, behind-the-scenes moments and official videos will appear in this space. Replace this text with your photos and video links when ready.</p>
+    <div class="grid"><article class="tile"><h3>Artist Photos</h3><p>Portraits and press images.</p></article><article class="tile"><h3>Music Artwork</h3><p>Official single and album covers.</p></article><article class="tile"><h3>Music Videos</h3><p>Official videos and performance clips.</p></article></div>
+  </div></section>
+  <section class="contact" id="contact"><div class="wrap">
+    <div class="section-label">Bookings & enquiries</div><h2>Connect with Flexzy JLM</h2>
+    <p class="lead">For bookings, collaborations, interviews and business enquiries, get in touch. Add your public business email and social media links below before publishing.</p>
+    <div class="socials">
+      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Flexzy JLM. All rights reserved.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
